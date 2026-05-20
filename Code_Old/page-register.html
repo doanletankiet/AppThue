@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <link rel="stylesheet preload" href="assets/css/plugins/fontawesome-5.css" as="style">
+    <link rel="stylesheet preload" href="assets/css/vendor/bootstrap.min.css" as="style">
+    <link rel="stylesheet preload" href="assets/css/vendor/swiper.css" as="style">
+    <link rel="stylesheet preload" href="assets/css/vendor/metismenu.css" as="style">
+    <link rel="stylesheet preload" href="assets/css/vendor/magnific-popup.css" as="style">
+    <link rel="stylesheet preload" href="assets/css/style.css" as="style">
+
+    <link rel="stylesheet" href="css/page-register.css">
+    
+    <title>VBGO</title>
+</head>
+<body>
+    <div class="register">
+        <div class="title">
+            <img src="images/logo.PNG" alt="">
+                
+            <h1>Đăng Ký</h1>
+        </div>
+        
+        <div id="notification"></div>
+        <div id="form-message"></div>
+        <form action="#" id="auth-form">
+            <input type="text" placeholder="Họ tên" class="input-signup-name">
+            <input type="email" placeholder="Email" class="input-signup-username">
+            <input type="password" placeholder="Mật khẩu" class="input-signup-password">
+            <input type="number" placeholder="Số điện thoại" id="input-signup-phone">
+            
+        </form>
+        <div class="terms">
+            <input type="radio" id="checkbox">
+            <label for="checkbox">Tôi đồng ý <a href="#">Điều khoản và điều kiện</a></label>
+        </div>
+
+        <div><button type="submit" class="btn-register signup__signInButton">Đăng Ký</button></div>
+        
+        <div class="member">Bạn đã có tài khoản? <a href="page-login.html">Đăng nhập</a></div>
+        
+    
+    </div>
+
+
+    
+    <script src="https://cdn.jsdelivr.net/npm/axios@1.1.2/dist/axios.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/dayjs@1/dayjs.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/dayjs@1.11.9/plugin/relativeTime.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/dayjs@1.11.9/locale/vi.js"></script>  
+<script src="https://www.gstatic.com/firebasejs/8.2.9/firebase-app.js"></script>
+<script src="https://www.gstatic.com/firebasejs/8.2.9/firebase-auth.js"></script>
+<script src="https://www.gstatic.com/firebasejs/8.2.9/firebase-database.js"></script>
+<script src="js/page-register.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <link rel="stylesheet" href="css/confirm-number.css">
+    
+    <title>VBGO</title>
+</head>
+
+<body>
+    <div class="confirm">
+        <h1 class="confirm-title">Nhập mã xác nhận</h1>
+        <div class="border">
+            <div class="border-box">
+                <input type="number" id="otpInput1" maxlength="1" oninput="focusNext(this)" />
+                <input type="number" id="otpInput2" maxlength="1" oninput="focusNext(this)" />
+                <input type="number" id="otpInput3" maxlength="1" oninput="focusNext(this)" />
+                <input type="number" id="otpInput4" maxlength="1" />
+
+    
+                <!-- <div class="box box-number1"></div>
+                <div class="box box-number2"></div>
+                <div class="box box-number3"></div>
+                <div class="box box-number4"></div> -->
+            </div>
+            <!-- <p class="send-code" onclick="resendOTP()">Gửi lại mã xác nhận</p> -->
+            <div class="box box-continue" onclick="verifyOTP()" id="verify_otp">Tiếp tục</div>
+        </div>
+
+        
+        <div id="messageContainer"></div>
+
+        
+        <script src="https://cdn.jsdelivr.net/npm/axios@1.1.2/dist/axios.min.js"></script>
+        <script src="https://cdn.jsdelivr.net/npm/dayjs@1/dayjs.min.js"></script>
+        <script src="https://cdn.jsdelivr.net/npm/dayjs@1.11.9/plugin/relativeTime.js"></script>
+        <script src="https://cdn.jsdelivr.net/npm/dayjs@1.11.9/locale/vi.js"></script>  
+
+        <script src="js/confirm-number.js"></script>
+    </div>
+</body>
+
+</html>

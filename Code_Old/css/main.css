@@ -1,0 +1,236 @@
+*,
+*::before,
+*::after {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box
+}
+body {
+    /* padding: 12px 22px; */
+    background-color: #fff;
+    color: #000;
+    border: 5px solid #000;
+    height: 789px;
+    border-radius: 25px;
+}
+
+.profile-banner {
+    position: relative;
+    background-color: #0976e2;
+    padding-bottom: 60px;
+    z-index: 0;
+}
+.profile-name {
+    font-size: 16px;
+    margin: 6px;
+    color: #fff;
+}
+.profile-title {
+    display: flex;
+    justify-content: space-between;
+    align-items: start;
+    padding: 12px 22px;
+}
+.profile-icon {
+    background-color: #D9D9D9;
+    border: 1px solid rgb(214, 204, 204);
+    border-radius: 50%;
+    width: 13%;
+    padding: 6px 8px;
+}
+
+.profile-icon a{
+    color: #000;
+}
+
+.profile-search-vehicle{
+    border-radius: 15px;
+    background-color: rgba(247, 241, 241, 0.1);
+    padding: 6px 12px;
+    margin: 0 18px;
+    outline: none;
+}
+
+.search-vehicle{
+    color: #D9D9D9 ;
+}
+
+.profile-account {
+    position: relative;
+    border: 3px solid #EDEBEB;
+    background-color: #F5F5F5;
+    border-radius: 15px;
+    width: 70%;
+    color: #0976e2;
+    top: -30px;
+    right: -60px;
+    z-index: 1;
+    
+}
+.account h2, .account p {
+    color: #000;
+    font-size: 16px;
+    font-weight: 400;
+    margin: 0;
+}
+.account {
+    text-align: center;
+    border-bottom: 3px solid #D9D9D9;
+    margin: 0 20px;
+}
+
+.recharge-transaction {
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+}
+
+
+.profile-news {
+    /* position: absolute;
+    z-index: 0; */
+    color: #000;
+}
+
+.profile-bars {
+    position: fixed;
+    bottom: 0;
+    color: #0976e2;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    border-top: 1px solid #0976e2;
+    margin: 5px auto;
+    width: 100%;
+}
+
+a.icon-bars {
+    margin: 2px 10px;
+}
+.icon-bars .icon-thumb {
+    height: 30px;
+    margin-left: 8px;
+}
+
+.icon-bars p {
+    font-size: 12px;
+    margin-left: -4px;
+   
+    white-space: nowrap;
+}
+
+.icon-bars .icon-qr {
+    max-width: 55px;
+}
+
+.recharge-transaction img {
+    display: flex;
+    flex-direction: row;
+}
+
+.recharge-transaction-content {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+    margin: 10px;
+}
+
+.recharge-transaction .recharge {
+    margin-right: 20px;
+}
+.recharge-transaction-content img {
+    width: 40px;
+}
+
+.recharge-transaction-content .recharge-transaction-infor {
+    font-size: 14px;
+    overflow-wrap: normal;
+}
+
+/* .echo-dropdown-main-element {
+    position: absolute;
+    left: 500px;
+    overflow: hidden;
+} */
+
+/* 
+.echo-submenu .list-unstyled .menu-pages li a {
+  height: 100%;
+  width: 250px;
+  position: absolute;
+  overflow: hidden;
+  z-index: 1;
+  top: 0;
+  left: 0;
+  background-color: #111;
+  padding-top: 20px;
+} */
+
+
+a.echo-dropdown-main-element{
+    color: #fff;
+}
+
+.echo-site-main-logo-menu-social{
+    background-color: blue;
+}
+
+.echo-site-main-logo-menu-social ul.echo-desktop-menu li.menu-item{
+     padding: 0;
+}
+
+.echo-site-main-logo-menu-social ul.echo-desktop-menu li.echo-has-dropdown a.echo-dropdown-main-element::after {
+    content: "\f007" !important;
+    border-radius: 50%; /* Tạo hình tròn */
+    background-color: #fff; /* Thêm màu nền cho hình tròn */
+    padding: 5px; /* Tăng kích thước để tạo nền hình tròn */
+    color: blue; /* Thêm màu chữ cho hình tròn */
+    width: 40px;
+    height: 40px;
+    margin-top: -7px;
+}
+
+.echo-site-main-logo-menu-social ul.echo-desktop-menu li.echo-has-dropdown a.echo-dropdown-main-element{
+    padding-right: 189px;
+}
+
+#timer{
+    height: 50px;
+    text-align: center;
+    font-size: 30px;
+    font-weight: 500;
+}
+
+h3 {
+    text-align: center;
+    font-size: 23px;
+    font-weight: 500;
+    color: #000;
+}
+
+#map {
+    height: 250px;
+    width: 400px;
+  }
+
+
+  #returnButton {
+    background-color: #fff;
+    color: #0976e2;
+    font-weight: 600;
+    font-size: 18px;
+    padding: 10px 25px;
+    border: 4px solid #0976e2;
+    border-radius: 10px;
+    width: 40%;
+    text-align: center;
+    margin-left: 30%;
+    margin-top: 190px;
+    
+}
+#returnButton:hover {
+    color: #fff;
+    background-color: #0976e2;
+}

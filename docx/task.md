@@ -1,0 +1,22 @@
+# Danh sách công việc triển khai VBGO App
+
+- `[x]` 1. Cấu trúc lại thư mục và cài đặt dependencies (Firebase Auth, Database).
+- `[x]` 2. Luồng Xác Thực (Login, Register, Forgot Password).
+  - `[x]` 2.1. Giao diện Login (`login_screen.dart`).
+  - `[x]` 2.2. Giao diện Đăng ký (`register_screen.dart`) với CCCD và Phone.
+  - `[x]` 2.3. Giao diện Quên mật khẩu (`forgot_password_screen.dart`).
+  - `[ ]` 2.4. Logic Firebase Auth & Database cho người dùng.
+- `[x]` 3. Màn hình Chính và Chi tiết Xe.
+  - `[x]` 3.1. Cập nhật `home_screen.dart` hiển thị danh sách xe từ Firebase.
+  - `[x]` 3.2. Thêm thanh tìm kiếm và lọc.
+  - `[x]` 3.3. Tạo `bike_detail_screen.dart` (Thông tin, giá, trạm).
+- `[x]` 4. Luồng Thuê Xe.
+  - `[x]` 4.1. Cập nhật `qr_tab.dart` để chọn thanh toán trước khi thuê.
+  - `[x]` 4.2. Tạo `active_trip_screen.dart` theo dõi chuyến đi đang diễn ra.
+  - `[x]` 4.3. Logic Trả xe, tính tiền và cập nhật Firebase.
+- `[x]` 5. Cá Nhân và Lịch Sử.
+  - `[x]` 5.1. Cập nhật `profile_tab.dart` (hiển thị thông tin người dùng).
+  - `[x]` 5.2. Tạo `history_screen.dart` danh sách chuyến đi.
+  - `[x]` 5.3. Tạo `history_detail_screen.dart` chi tiết một chuyến đi.
+- `[x]` 6. Cập nhật `main.dart` điều hướng từ Splash -> Login/Home.
+- `[x]` 7. Kiểm tra & Hoàn thiện giao diện (Màu sắc, Font chữ Roboto).

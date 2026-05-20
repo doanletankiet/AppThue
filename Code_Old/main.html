@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>VBGO</title>
+
+    <link rel="stylesheet preload" href="assets/css/plugins/fontawesome-5.css" as="style">
+    <link rel="stylesheet preload" href="assets/css/vendor/bootstrap.min.css" as="style">
+    <link rel="stylesheet preload" href="assets/css/vendor/swiper.css" as="style">
+    <link rel="stylesheet preload" href="assets/css/vendor/metismenu.css" as="style">
+    <link rel="stylesheet preload" href="assets/css/vendor/magnific-popup.css" as="style">
+    <link rel="stylesheet preload" href="assets/css/style.css" as="style">
+
+    <link rel="stylesheet" href="css/main.css">
+</head>
+
+<body>
+    <div class="profile-banner">
+        <div class="profile-title">
+            <p class="profile-name">Xin chào bạn đến với VBGO</p>
+            <div class="echo-site-main-logo-menu-social">            
+                <ul class="list-unstyled echo-desktop-menu" id="mainMenu"> 
+                </ul>
+            </div>
+        </div>
+        <div class="profile-search-vehicle">
+            <a href="bike-stop.html">
+                <input type="text" class="search-vehicle" placeholder="Tìm kiếm trạm xe">
+            </a>
+        </div>
+    </div>
+
+    <div class="profile-account">
+        <div class="account">
+            <h2 class="account-money">Tài khoản chính</h2>
+            <p class="money" id="money">0đ</p>
+        </div>
+        <div class="recharge-transaction">
+            <div class="recharge">
+                <a class="recharge-transaction-content" href="recharge.html">
+                    <img src="images/heo.PNG" alt="">
+                    <p class="recharge-transaction-infor">Nạp tiền</p>
+                </a>
+            </div>
+            <div class="transaction">
+                <a class="recharge-transaction-content" href="transaction.html">
+                    <img src="images/lich_su_giao_dich.PNG" alt="">
+                    <p class="recharge-transaction-infor">Lịch sử giao dịch</p>
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Thông tin người dùng 
+    <div class="profile-user-info">
+        <h3>Thông tin người dùng</h3>
+        <p>Tên: <span id="user-name">Đang tải...</span></p>
+        <p>Email: <span id="user-email">Đang tải...</span></p>
+        <p>Phone: <span id="user-phone">Đang tải...</span></p>
+    </div>
+-->
+    <div class="profile-news">
+        <h3>Thời gian của chuyến đi</h3>
+        <div id="timer"></div>
+        <button id="returnButton" onclick="stopTimerAndHandleReturn('statuskey')">Trả xe</button>
+    </div>
+
+    <div class="profile-bars">
+        <a class="icon-bars" href="#">
+            <img src="images/trang_chu.PNG" alt="" class="icon-thumb"><p>Trang chủ</p></a>
+        <a class="icon-bars" href="guide.html">
+            <img src="images/huong_dan.PNG" alt="" class="icon-thumb"><p>Hướng dẫn</p></a>
+        <a class="icon-bars" href="qr_code.html">
+            <img src="images/ma_qr.PNG" alt="" class="icon-qr"></a>
+        <a class="icon-bars" href="bike-stop.html">
+            <img src="images/chuyen_di.PNG" alt="" class="icon-thumb"><p>Chuyến đi</p></a>
+        <a class="icon-bars" href="information-account.html">
+            <img src="images/z4995876284792_d089e974102bf434a93c1aa3b175745d.jpg" alt="" class="icon-thumb"><p>Tài khoản</p></a>
+    </div>
+
+    <!-- Firebase SDK -->
+    <script src="https://www.gstatic.com/firebasejs/8.2.9/firebase-app.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/8.2.9/firebase-auth.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/8.2.9/firebase-database.js"></script>
+
+    <!-- Main JS -->
+    <script src="js/main.js"></script>
+
+    <!-- Lấy thông tin người dùng -->
+    <script>
+        const firebaseConfig = {
+            apiKey: "AIzaSyCgIdFXjjgRoym-zGAH3STrGZws1MnVTD8",
+            authDomain: "thuexedap-fb1fa.firebaseapp.com",
+            databaseURL: "https://thuexedap-fb1fa-default-rtdb.asia-southeast1.firebasedatabase.app",
+            projectId: "thuexedap-fb1fa",
+            storageBucket: "thuexedap-fb1fa.firebasestorage.app",
+            messagingSenderId: "78988661823",
+            appId: "1:78988661823:web:6a0527d2ea75a3f4b2548a"
+        };
+
+        if (!firebase.apps.length) {
+            firebase.initializeApp(firebaseConfig);
+        }
+
+        firebase.auth().onAuthStateChanged((user) => {
+            if (user) {
+                const uid = user.uid;
+                firebase.database().ref('users/' + uid).once('value')
+                    .then((snapshot) => {
+                        const userData = snapshot.val();
+                        if (userData) {
+                            document.getElementById("user-name").innerText = userData.name;
+                            document.getElementById("user-email").innerText = userData.email;
+                            document.getElementById("user-phone").innerText = userData.phone;
+                        }
+                    })
+                    .catch((error) => {
+                        console.error("Lỗi khi tải thông tin người dùng: ", error);
+                    });
+            } else {
+                window.location.href = "page-login.html";
+            }
+        });
+    </script>
+</body>
+
+</html>

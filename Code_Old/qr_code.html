@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+  <html lang="en">
+  <head>
+      <meta charset="UTF-8">
+      <meta name="viewport" content="width=device-width, initial-scale=1.0">
+      <title>VBGO</title>
+      <link rel="stylesheet" href="../appvbgo/css/qr_code.css">
+  </head>
+  <body>
+      
+      <h2>Chọn file hoặc quét mã QR</h2>
+      <div class="box-qr">
+          <div id="my-qr-reader"></div> 
+      </div>
+      <div id="you-qr-result"></div> 
+      <script src="https://unpkg.com/html5-qrcode"></script>
+      <div id="reader" style="width:300px"></div>
+<script>
+    function onScanSuccess(qrCodeMessage) {
+        alert(`QR Code detected: ${qrCodeMessage}`);
+    }
+
+    function onScanError(errorMessage) {
+        // console.log(errorMessage);
+    }
+
+    let html5QrCode = new Html5Qrcode("reader");
+    html5QrCode.start(
+        { facingMode: "environment" },
+        {
+            fps: 10,
+            qrbox: 250
+        },
+        onScanSuccess,
+        onScanError
+    ).catch(err => {
+        console.error("Unable to start scanning.", err);
+    });
+</script>	
+      <script src="js/qr_code.js"></script>
+      <script src="https://www.gstatic.com/firebasejs/8.2.9/firebase-app.js"></script>
+      <script src="https://www.gstatic.com/firebasejs/8.2.9/firebase-database.js"></script>
+      
+  </body>
+  </html>

@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <link rel="stylesheet preload" href="assets/css/plugins/fontawesome-5.css" as="style">
+    <link rel="stylesheet preload" href="assets/css/vendor/bootstrap.min.css" as="style">
+    <link rel="stylesheet preload" href="assets/css/vendor/swiper.css" as="style">
+    <link rel="stylesheet preload" href="assets/css/vendor/metismenu.css" as="style">
+    <link rel="stylesheet preload" href="assets/css/vendor/magnific-popup.css" as="style">
+    <link rel="stylesheet preload" href="assets/css/style.css" as="style">
+
+    <link rel="stylesheet" href="css/information-account.css">
+    
+    <title>VBGO</title>
+</head>
+<body>
+    <div class="information-account">
+        <div class="information-nav">
+            <a href="main.html"><img src="images/z4845797367920_327321acdb59f6a778f3627f24de5204.jpg" alt=""></a>
+            <h1 class="infor-title">Thông tin tài khoản</h1>
+        </div>
+        <div class="information-echo">
+            <div class="infor-avatar">
+                <button class="infor-img"><i class="fa-solid fa-user"></i></button>
+                
+            </div>
+            <h2 id="nameid">Name ID</h2>
+        </div>
+        <form action="#" method="post" role="form" id="auth-form" class="php-email-form">
+        <div class="infor-self">
+            <div class="form-group">
+                <input
+                readonly
+                  type="email"
+                  class="form-control"
+                  name="email"
+                  id="email"
+                  placeholder="Your Email"
+                  
+                />
+              </div>
+            <div class="form-group">
+                <input
+                readonly
+                  type="text"
+                  class="form-control"
+                  name="name"
+                  id="name"
+                  placeholder="Your Name"
+                  required
+                />
+            </div>
+            <div class="form-group">
+                <input
+                readonly
+                  type="text"
+                  class="form-control"
+                  name="phone"
+                  id="phone"
+                  placeholder="Your Phone"
+                  required
+                />
+              </div>
+            
+        </div>
+        <div class="change-infor">
+            <!-- <a href="#"><button>Chỉnh sửa hồ sơ</button></a> -->
+            <a href="#" id="btnLog">Đăng xuất</a>
+        </div>
+
+    </form>
+    </div>
+
+
+    <script src="https://cdn.jsdelivr.net/npm/axios@1.1.2/dist/axios.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/dayjs@1/dayjs.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/dayjs@1.11.9/plugin/relativeTime.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/dayjs@1.11.9/locale/vi.js"></script> 
+<script src="https://www.gstatic.com/firebasejs/8.2.9/firebase-app.js"></script>
+<script src="https://www.gstatic.com/firebasejs/8.2.9/firebase-auth.js"></script>
+<script src="https://www.gstatic.com/firebasejs/8.2.9/firebase-database.js"></script>
+
+    <!-- <script src="js/information.js"></script> -->
+    <script src="js/profile.js"></script>
+   
+</body>
+</html>

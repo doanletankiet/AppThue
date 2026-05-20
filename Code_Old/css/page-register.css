@@ -1,0 +1,127 @@
+*,
+*::before,
+*::after {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box
+}
+
+body {
+    text-align: center;
+    height: 789px;
+    border: 5px solid #000;
+    border-radius: 25px;
+}
+
+form input {
+    width: 92%;
+    outline: none;
+    border: 1px solid #fff;
+    padding: 12px 20px;
+    margin-bottom: 10px;
+    border-radius: 20px;
+    
+    background-color: #e4e4e4;
+}
+
+input[type=text],input[type=email],input[type=password],input[type=number] {
+    /* box-shadow: 0 0 30px rgba(0,0,0, 0.1); */
+    border: 1px solid #e4e4e4;
+    border-bottom: 5px solid #e4e4e4;
+    outline: none;
+    padding: 10px;
+    border-radius: 20px;
+}
+
+input::-webkit-outer-spin-button,
+input::-webkit-inner-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+
+button {
+    padding: 10px 0;
+    border: 2px solid #0976e2;
+    border-radius: 20px;
+    outline: none;
+    width: 90%;
+    color: #0976e2;
+    font-weight: 700;
+    font-size: 18px;
+    background-color: #fff;
+    cursor: pointer;
+}
+
+.terms {
+    margin-top: 20px;
+}
+
+
+input[type="radio"] { 
+    position: absolute;
+    opacity: 0;
+    cursor: pointer;
+    width: 0;
+    height: 0;
+}
+
+label {
+    padding-left: 35px;
+    position: relative;
+    margin: 0;
+    line-height: 20px;
+}
+
+label:before {
+    border-radius: 50%;
+    position: absolute;
+    top: 50%;
+    left: 0;
+    content: '';
+    background: #fff !important;
+    border: 1px solid grey;
+    margin-top: -5px;
+    margin-left: -20px;
+}
+
+input[type="radio"]:checked ~ label:after {
+    width: 11px;
+    height: 11px;
+    border-radius: 50%;
+    position: absolute;
+    top: 50%;
+    left: 0px;
+    content: '';
+    background: #0976e2;
+    margin-top: -2px;
+    margin-left: -18px;
+}
+
+.register {
+    margin: 20px;
+    padding: 15px;
+}
+
+.terms a {
+    color: #0976e2;
+}
+
+.btn-register {
+    margin: 20px;
+    padding: 15px;
+}
+
+.btn-register:hover {
+    background-color: #0976e2;
+    color: #fff;
+    transition: 1s;
+}
+
+
+.member {
+    padding: 10px;
+}
+.member a {
+    color: #0976e2;
+}
+

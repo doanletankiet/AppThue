@@ -1,0 +1,26 @@
+.btnGetStarted a {
+    padding: 10px;
+    border-radius: 7px;
+    font-size: 18px;
+    font-weight: 700;
+    color: #fff;
+    background-color: #0976e2;
+    width: 85%;
+    margin: 0 27px;
+    transition: 1.5s;
+}
+
+.btnGetStarted a:hover {
+    color: #000;
+    background-color: white;
+}
+.title-vbgo {
+    text-align: center;
+    padding: 30px;
+}
+
+.element-hero-thumb {
+    padding: 50px 0px;
+    width: 100%;
+    background-color: #fff;
+}

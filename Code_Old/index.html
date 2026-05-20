@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+
+    <title>VBGO</title>
+
+    <!--  PWA + iOS full screen support -->
+    <meta name="theme-color" content="#0134d4">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black">
+    <link rel="manifest" href="manifest.json">
+
+    <!--  iOS App Icon -->
+    <link rel="apple-touch-icon" href="icons/icon-192.png">
+
+    <!--  CSS links -->
+    <link rel="stylesheet preload" href="assets/css/plugins/fontawesome-5.css" as="style">
+    <link rel="stylesheet preload" href="assets/css/vendor/bootstrap.min.css" as="style">
+    <link rel="stylesheet preload" href="assets/css/vendor/swiper.css" as="style">
+    <link rel="stylesheet preload" href="assets/css/vendor/metismenu.css" as="style">
+    <link rel="stylesheet preload" href="assets/css/vendor/magnific-popup.css" as="style">
+    <link rel="stylesheet preload" href="assets/css/style.css" as="style">
+    <link rel="stylesheet" href="assets/css/animate.min.css">
+    <link rel="stylesheet" href="css/index.css">
+</head>
+
+<body>
+    <div class="element-hero">
+        <div class="xedap-vbgo animate__animated animate__backOutRight">
+            <img src="images/xedap.PNG" alt="xedap">
+        </div>
+        <div class="title-vbgo animate__animated animate__bounceIn">
+            <img src="images/logo.PNG" alt="logo-vbgo">
+        </div>
+
+        <div class="btnGetStarted">
+            <a class="btn btn-warning btn-lg" href="page-login-register.html">Bắt Đầu</a>
+        </div>
+    </div>
+
+    <!--  Optional: PWA service worker (cho Android/PWA full) -->
+    <script>
+        if ('serviceWorker' in navigator) {
+            navigator.serviceWorker.register('/service-worker.js')
+                .then(() => console.log('Service Worker registered'));
+        }
+    </script>
+</body>
+
+</html>

@@ -1,0 +1,68 @@
+*,
+*::before,
+*::after {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box
+}
+
+body {
+    background: #e8eaec !important;
+    padding: 0;
+    margin: 0;
+    text-align: center;
+    width: 100%;
+    height: 100%;
+    top: 0;
+    left: 0;
+}
+
+.the-frame {
+    padding: 20px;
+}
+
+.phone {
+    box-shadow: 0 10px 20px rgb(30 42 90 / 10%), inset 4px 4px 6px rgb(0 0 0 / 10%), inset -3px -3px 10px rgb(176 187 230 / 80%);
+    display: inline-block;
+    padding: 40px 15px 15px 15px;
+    border-radius: 36px;
+    background: #000;
+    position: relative;
+}
+
+.phone:before {
+    content: "";
+    height: 8px;
+    width: 100px;
+    position: absolute;
+    left: 50%;
+    top: 20px;
+    background: #f0f2fa;
+    margin-left: -50px;
+    border-radius: 4px;
+    box-shadow: inset 0 2px 5px rgb(0 0 0 / 5%);
+
+}
+
+.phone:after {
+    content: "";
+    height: 8px;
+    width: 8px;
+    position: absolute;
+    left: 50%;
+    top: 20px;
+    background: #f0f2fa;
+    margin-left: 60px;
+    border-radius: 4px;
+    box-shadow: inset 0 2px 5px rgb(0 0 0 / 5%);
+}
+
+.phone_3df {
+    border-color: #fff;
+    box-shadow: inset 0 3px 10px rgb(0 0 0 / 20%);
+    border-radius: 24px;
+    overflow: hidden;
+    border: 2px solid #e1e6f5;
+    width: 362px;
+    height: 664px;
+}

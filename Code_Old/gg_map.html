@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>VBGO</title>
+    <script src="https://polyfill.io/v3/polyfill.min.js?features=default"></script>
+    <link rel="stylesheet" type="text/css" href="css/gg_map.css">
+    <script src="js/gg_map.js"></script>
+</head>
+<body>
+    <div id="floating-panel">
+        <div>
+            <div>
+                <input type="text" id="from", placeholder="Origin">
+            </div>
+        </div>
+        <div>
+            <div>
+                <input type="text" id="to", placeholder="Destination">
+            </div>
+        </div>
+        <b>Mode of Travel</b>
+        <select id="mode">
+            <option value="DRIVING">Driving</option>
+            <option value="WALKING">WALKING</option>
+            <option value="BICYCLING">BICYCLING</option>
+            <option value="TRANSIT">TRANSIT</option>
+        </select>
+        <div id="map">
+            
+        </div>
+
+    </div>
+
+
+    
+    
+    
+    <script async defer src="https://maps.googleapis.com/maps/api/js?key=AIzaSyBdNXDeQuLfc7qJbMQizfs_yv_zmxyph3I&callback=initMap">
+
+    </script>
+</body>
+</html>

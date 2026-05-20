@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <link rel="stylesheet preload" href="assets/css/plugins/fontawesome-5.css" as="style">
+    <link rel="stylesheet preload" href="assets/css/vendor/bootstrap.min.css" as="style">
+    <link rel="stylesheet preload" href="assets/css/vendor/swiper.css" as="style">
+    <link rel="stylesheet preload" href="assets/css/vendor/metismenu.css" as="style">
+    <link rel="stylesheet preload" href="assets/css/vendor/magnific-popup.css" as="style">
+    <link rel="stylesheet preload" href="assets/css/style.css" as="style">
+
+    <link rel="stylesheet" href="css/recharge.css">
+    
+    <title>VBGO</title>
+</head>
+<body>
+    <div class="recharge">
+        <div class="recharge-nav">
+            <a href="main.html"><i class="fa-solid fa-chevron-left"></i></a>
+            <h1 class="infor-title">Nạp tiền</h1>
+        </div>
+        <div class="recharge-echo">
+            <div class="recharge-echo-title">
+                <h2>Số tiền muốn nạp</h2>
+                <div id="myMoney">0</div>
+                
+            </div>
+            <div class="recharge-echo-fee">
+                <button><a href="#" id="20k">20000</a></button>
+                <button><a href="#" id="50k">50000</a></button>
+                <button><a href="#" id="100k">100000</a></button>
+            </div>
+            
+        </div>
+        <div class="payment-methods">
+            <h2>Mã khuyến mã</h2>
+            <div class="payment-methods-fee">
+                <a href="#">
+                    <img src="images/z5020358349064_3a0181edf369c948d28ed11282c13f6a.jpg" alt="">
+                    <p>Mã giảm 50% dịp Tết Âm lịch</p>
+                </a>
+                <a href="#">
+                    <img src="images/z5020400422635_4097db6e19bda758b458bc084f42a6fc.jpg" alt="">
+                    <p class="code2">Mã khách hàng thân thiết</p>
+                </a>
+            </div>
+        </div>
+        <a href="#"><button type="submit" class="btn-log" id="naptien">Nạp</button></a>
+    </div>
+
+    	<script src="https://www.gstatic.com/firebasejs/8.2.9/firebase-app.js"></script>
+	<script src="https://www.gstatic.com/firebasejs/8.2.9/firebase-database.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/8.10.0/firebase-auth.js"></script>
+	<script src="js/recharge.js"></script>
+
+    <script src="https://cdn.jsdelivr.net/npm/js-cookie@3.0.1/dist/js.cookie.min.js"></script>
+</body>
+</html>

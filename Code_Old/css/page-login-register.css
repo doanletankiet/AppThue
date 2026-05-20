@@ -1,0 +1,122 @@
+*,
+*::before,
+*::after {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box
+}
+
+body {
+    height: 789px;
+    border: 5px solid #000;
+    border-radius: 25px;
+}
+
+.page-login-register {
+    text-align: center;
+    
+}
+
+
+
+.login-register{
+    margin-top: 25px;
+}
+
+ a {
+    padding: 10px;
+    border-radius: 7px;
+    font-size: 18px;
+    font-weight: 700;
+    color: #0976e2;
+    background-color:#fff;
+    width: 65%;
+    margin: 10px auto;
+    transition: 1.5s;
+    border: 2px solid #0976e2;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+   
+}
+
+
+ a:hover {
+    color: #fff;
+    background-color: #0976e2;
+    border: 2px solid #0976e2;
+}
+
+/*---------- SLIDE ANIMATION --------------*/
+
+
+@keyframes slide_animation{
+    0% {left:0px;}
+    10% {left:0px;}
+    20% {left:420px;}
+    30% {left:420px;}
+    40% {left: 840px;}
+    50% {left: 840px;}
+    60% {left: 420px;}
+    70% {left: 420px;}
+    80% {left: 0px;}
+    90% {left: 0px;}
+    100% {left:0px;}
+}
+
+@-webkit-keyframes slide_animation{
+    0% {left:0px;}
+    10% {left:0px;}
+    20% {left:420px;}
+    30% {left:420px;}
+    40% {left: 840px;}
+    50% {left: 840px;}
+    60% {left: 420px;}
+    70% {left: 420px;}
+    80% {left: 0px;}
+    90% {left: 0px;}
+    100% {left:0px;}
+}
+
+.slide-images{
+    width: 1260px;
+    height: 400px;
+    margin: 0 0 0 -840px;
+    position: relative;
+    -webkit-animation-name: slide_animation;
+    animation-name: slide_animation;
+    -webkit-animation-duration: 10s;
+    animation-duration: 10s;
+    -webkit-animation-iteration-count: infinite;
+    animation-iteration-count: infinite;
+    -webkit-animation-direction: alternate;
+    animation-direction: alternate;
+    -webkit-animation-play-state: running;
+    animation-play-state: running;
+}
+
+.img-container{
+    height: 400px;
+    width: 420px;
+    position: relative;
+    float: left;
+}
+
+p{
+    padding-left: 25px;
+    padding-right: 40px;
+    font-size: 20px;
+}
+
+.slider-frame{
+    overflow: hidden;
+    height: 480px;
+    width: 420px;
+    margin-top: 20px;
+}
+
+img {
+    height: 300px;
+    margin-top: 10px;
+    margin-bottom: 35px;
+}

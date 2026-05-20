@@ -1,0 +1,7 @@
+  apiKey: "AIzaSyCgIdFXjjgRoym-zGAH3STrGZws1MnVTD8",
+  authDomain: "thuexedap-fb1fa.firebaseapp.com",
+  databaseURL: "https://thuexedap-fb1fa-default-rtdb.asia-southeast1.firebasedatabase.app",
+  projectId: "thuexedap-fb1fa",
+  storageBucket: "thuexedap-fb1fa.firebasestorage.app",
+  messagingSenderId: "78988661823",
+  appId: "1:78988661823:web:6a0527d2ea75a3f4b2548a"

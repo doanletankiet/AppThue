@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Transaction</title>
+</head>
+
+<body>
+  <h1>Chi tiết giao dịch</h1>
+  <p>Số tiền đã trừ: <span id="amount">0đ</span></p>
+  <p>Số dư hiện tại: <span id="balance">0đ</span></p>
+
+  <!-- Nút Trả xe -->
+  <!--<button onclick="redirectToMain()">Trả xe</button>-->
+  <button onclick="backToMain()">Quay lại</button>
+  <!-- Firebase -->
+  <script src="https://www.gstatic.com/firebasejs/8.2.9/firebase-app.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/8.2.9/firebase-database.js"></script>
+
+  <!-- Gắn script xử lý -->
+  <script src="js/transaction.js"></script>
+</body>
+</html>

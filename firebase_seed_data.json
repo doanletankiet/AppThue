@@ -1,0 +1,108 @@
+{
+  "stations": {
+    "station_01": {
+      "name": "Trạm Đại học Quốc gia TP.HCM",
+      "address": "Khu phố 6, Linh Trung, Thủ Đức, TP.HCM",
+      "lat": 10.870094,
+      "lng": 106.803087,
+      "phone": "0909 111 222"
+    },
+    "station_02": {
+      "name": "Trạm KTX Khu A ĐHQG",
+      "address": "Linh Trung, Thủ Đức, TP.HCM",
+      "lat": 10.874560,
+      "lng": 106.800123,
+      "phone": "0909 333 444"
+    }
+  },
+  "bikes": {
+    "BIKE_S1_01": {
+      "name": "Xe đạp điện E-Bike 01",
+      "stationId": "station_01",
+      "status": "sẵn sàng",
+      "pricePerHour": 5000,
+      "lat": 10.870094,
+      "lng": 106.803087,
+      "currentUserId": null,
+      "tripStartTime": null,
+      "isEsp32": true
+    },
+    "BIKE_S1_02": {
+      "name": "Xe đạp thành phố City 02",
+      "stationId": "station_01",
+      "status": "sẵn sàng",
+      "pricePerHour": 5000,
+      "lat": 10.870200,
+      "lng": 106.803200,
+      "currentUserId": null,
+      "tripStartTime": null,
+      "isEsp32": false
+    },
+    "BIKE_S1_03": {
+      "name": "Xe đạp địa hình MTB 03",
+      "stationId": "station_01",
+      "status": "đang thuê",
+      "pricePerHour": 5000,
+      "lat": 10.870300,
+      "lng": 106.803300,
+      "currentUserId": "demo_user",
+      "tripStartTime": null,
+      "isEsp32": false
+    },
+    "BIKE_S1_04": {
+      "name": "Xe đạp thể thao Sport 04",
+      "stationId": "station_01",
+      "status": "hỏng",
+      "pricePerHour": 5000,
+      "lat": 10.870400,
+      "lng": 106.803400,
+      "currentUserId": null,
+      "tripStartTime": null,
+      "isEsp32": false
+    },
+    "BIKE_S2_01": {
+      "name": "Xe đạp điện E-Bike 05",
+      "stationId": "station_02",
+      "status": "sẵn sàng",
+      "pricePerHour": 5000,
+      "lat": 10.874560,
+      "lng": 106.800123,
+      "currentUserId": null,
+      "tripStartTime": null,
+      "isEsp32": false
+    },
+    "BIKE_S2_02": {
+      "name": "Xe đạp thành phố City 06",
+      "stationId": "station_02",
+      "status": "sẵn sàng",
+      "pricePerHour": 5000,
+      "lat": 10.874700,
+      "lng": 106.800300,
+      "currentUserId": null,
+      "tripStartTime": null,
+      "isEsp32": false
+    },
+    "BIKE_S2_03": {
+      "name": "Xe đạp địa hình MTB 07",
+      "stationId": "station_02",
+      "status": "sẵn sàng",
+      "pricePerHour": 5000,
+      "lat": 10.874800,
+      "lng": 106.800400,
+      "currentUserId": null,
+      "tripStartTime": null,
+      "isEsp32": false
+    }
+  },
+  "VehicleCondition": "Bình thường",
+  "statuskey": "đóng khóa",
+  "Location": {
+    "Lat": 10.870094,
+    "Lng": 106.803087
+  },
+  "Health": {
+    "GPS": "Tốt",
+    "MPU6050": "Hoạt động",
+    "SIM": "Hoạt động"
+  }
+}
